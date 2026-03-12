@@ -1,0 +1,93 @@
+/*Folha de estilo - BK STORE 
+Econverse - Front end 
+*/
+* { padding: 0px; margin: 0px;  }
+body { font-family: MavenPro-Black,sans-serif; }
+#box-bg { position: relative; float: left; z-index: 5; width: 1082px; height: 634px; padding: 0px; margin: 0px 0px; }
+.container { position: absolute; width: 1280px; height: 3610px; margin: 0 auto; }
+
+/*Begin header*/
+.container header { position: absolute; float left; width: 935px; height: 79px; z-index: 5; margin: 0px; padding: 0px; background-image: url('images/bg-header.png'); }
+#logo { position: relative; float: left; width: 107px; height: 82px; margin: 27px 40px; }
+#logo img { position: relative; float: left; width: 107px; height: 82px; }
+.container header nav { position: absolute; float: right; width: 700px; height: 22px; margin: 31px 245px; padding: 0px; }
+nav ul { list-style-type: none; text-align: center; width: 768px; float: left; }
+nav ul li { float: left; display: block; }
+nav ul li a { text-decoration: none; font-size: 12px; margin: 0px 76px 0px 0px; color: #000000; letter-spacing: 1.3px; }
+#icones { position: absolute; float: right; width: 322px; height: 82px; margin: 0px 952px; padding: 0px; }
+#icones form{ position: relative; width: 100%; height: 22px; float: left; margin: 33px 0px; }
+#icones form ul { list-style-type: none; float: right; }
+#icones form ul li { float left; display: inline; }
+#icones form ul li a { text-decoration: none; color: #000000; margin: 0px 40px; }
+#icones form img { float: left; width: 14px; height: 14px; margin: 0px; padding: 0px; }
+/*End header*/
+
+/*Begin main*/
+main #clear { position: relative; float: left; width: 100%; margin: 90px 0px; clear: both; }
+main { position: absolute; float: left; width: 1280px; height: 3530px; margin: 120px 0px; z-index: 5; }
+main #banner-txt { position: relative; float: right; z-index: 5; width: 420px; height: 422px; margin: 0px 33px; }
+main #banner-txt #titulo { font-size: 30.5px; font-family: Crimson Text; letter-spacing: 1px; }
+main #banner-txt #sub-titulo { font-size: 100px; color: #f9b29f; font-weight: bold; font-family: MavenPro-Black,solid,sans-serif; }
+main #banner-txt #txt { font-size: 14.1px; color: #8a8a8a; font-family: lato; line-height: 2; }
+main #banner-txt #mais { position: relative; float: left; text-decoration: none; color: #000000; font-weight: bold; margin: 25px 0px; }
+main #banner-txt span { float: left; position: absolute; width: 37px; height: 2px; margin: 32px 18px; background: #f9b29f; } 
+main #banner-txt2{ position: relative; float: left; width: 438px; height: 363px; clear: both; padding: 0px; margin: 0px 67px; }
+main #banner2{ position: relative; float: right; margin: 76px 0px; }
+main #banner-txt2 #banner2-titulo { font-size: 25px; color: #f9b29f; font-family: Crimson Text; }
+main #banner-txt2 #banner2-sub{ font-size: 60px; font-weight: bold; font-family: MavenPro-Black,solid,sans-serif; }
+main #banner-txt2 #txt { font-size: 14px; color: #8a8a8a; font-family: lato; line-height: 3; }
+main #banner-txt2 a { font-size: 12px; text-decoration: none; color: #000000; letter-spacing: 2px; font-weight: bold; float: left; }
+main #banner-txt2 span { float: left; width: 38px; height: 4px; margin: 5px 24px; background: #f9b29f; }
+main .carousel1 { position: absolute; clear: both; float: left; width: 870px; height: 479px; padding: 0px; margin: 970px 30px; }
+main .carousel1 ul { list-style-type: none; }
+main .carousel1 img{ display: block; float: left; margin: 0px 15px; }
+#setas { position: relative; float: left; clear: both; padding: 0px; z-index: 3; margin: -45px 823px; width: 113px; height: auto; bottom: 0px; }
+#setas ul { list-style-type: none; }
+main #banner-side3{ position: relative; float: left; width: 1280px; height: 690px; margin: 70px 0px; }
+main #banner3-left{ position: relative; float: left; width: 479px; height: 600px; margin: 90px 50px; }
+main #banner3-left #banner3-left-titulo { font-size: 31px; margin-bottom: 15px; font-weight: bold; font-family: Crimson Text,italic; }
+main #banner3-right{ position: absolute; float: left; width: 801px; height: auto; margin: 164px 509px; }
+main #banner3-left #nk-valentines { position: relative; font-size: 32px; color: #fff; margin: 285px 125px; }
+main #banner-side3 #banner3-left #banner3-left-box{ float: left; position: relative; width: 477px; height: 358px; background-image: url('../images/bg-banner4.png'); border: 1px solid #c8c8c8; clear: both; margin: 260px 0px; }
+main #banner-side3 #banner3-left #banner3-left-box #banner4-box { float: left; margin: -134px 64px; }
+main #banner-side3 #banner3-left #banner3-left-box #box4-txt { position: relative; float: left; margin: 170px 114px; }
+main #banner3-right #box-bg-main { position: absolute; float: right; margin: 70px -47px; }
+main #banner3-right #banner3-titulo {font-size: 25px; color: #f9b29f; font-family: Crimson Text; }
+main #banner3-right #banner3-sub { font-size: 60px; font-weight: bold; }
+main #banner3-right #banner3-mais { float: left; font-size: 12px; text-decoration: none; font-weight: bold; color: #000000; }
+main #banner3-right span{ float: left; width: 38px; height: 4px; margin: 5px 24px; background: #f9b29f; }
+main #banner3-right .img-box { float: left; display: block; width: 337px; height: auto; margin: 0px 16px; padding: 0px; }
+main #banner3-right #box-img { float: left; position: absolute; width: 740px; height: auto; margin: 90px -88px; font-size: 24.24px; font-family: Crimson Text,italic; font-weight: bold; }
+main #banner4-right { position: absolute; float: left; width: 801px; height: 300px; margin: 920px 509px; }
+main #banner4-right #box-txt-2{ position: relative; width: auto; height: 101px; margin: 20px 122px; }
+main #banner4-right #box-txt { color: #f9b39f; font-size: 25px; font-family: Crimson Text; }
+main #banner4-right #last { font-size: 60px; font-weight: bold; }
+main #banner4-right #box-img { float: left; position: absolute; width: 740px; height: auto; margin: 50px 20px; font-size: 24.24px; }
+main #banner4-right .img-box { float: left; display: block; width: 337px; height: auto; margin: 0px 16px; padding: 0px; }
+main #banner4-right #box-img .img-box #camisetas { font-size: 22px; color: #ff3b69; letter-spacing: 4px; z-index: 2; position: absolute; margin: 175px 40px; }
+main #banner4-right #box-img .img-box #jaquetas { font-size: 22px; color: #ff3b69; letter-spacing: 4px; z-index: 2; position: absolute; margin: 175px 40px; }
+main #banner4-right #box-img .img-box .valor { font-size: 253px; color: #FFFFFF; font-weight: bold; position: absolute; margin: 30px 20px; }
+main #banner4-right #box-img .img-box .off { position: absolute; float: right; margin: 150px 262px; clear: both; }
+main #banner4-right #box-img .img-boox .bg { float: right; margin: 0px auto; padding: 0px; }
+main #banner4-left { position: relative; float: left; width: 479px; height: auto; margin: 670px 0px; }
+main #banner4-left #box-txt-3{ position: absolute; margin: 100px 40px; }
+main #banner4-left #box-txt-3 #nkstore { font-size: 60px; font-weight: bold; }
+main #banner4-left #box-txt-3 #follow { font-size: 25px; color: #f9b39f; font-family: Crimson Text; letter-spacing: 4px; }
+main #carousel2 { position: absolute; float: right; width: 950px; height: 300px; margin: 200px 339px; }
+main .carousel2-img { float: left; margin: 0px 15px; }
+main #carousel2 #setas2 { float: right; width: 160px; height: 50px; margin: -79px 862px; }
+main #carousel2 #setas2 ul{ list-style-type: none; }
+main #carousel2 #setas2 ul li a img { float: left; margin: 0px 16px; }
+/*End main*/
+
+/*Begin footer*/
+footer{ position: relative; float: left; width: 100%; height: auto;  bottom: 0px; z-index: 21; margin: -80px 0px; padding: 0px; }
+footer #nav-footer #nav-footer-ul{ position: relative; float: left; margin: 30px 30px; list-style-type: none; width: 680px; height: 30px; }
+footer #nav-footer #nav-footer-ul li { float: left; display: block; padding: 0px; margin: 4px 0px; }
+footer #nav-footer #nav-footer-ul li a{ font-size: 12px; font-weight: bold; padding: 0px; margin: 10px 22px; letter-spacing: 3px; }
+footer #nav-footer #nav-social-ul{ position: relative; float: right; margin: 30px 0px; list-style-type: none; width: 415px; height: 30px; }
+footer #nav-footer #nav-social-ul li { float: left; display: block; padding: 0px; margin: 4px 0px; }
+footer #nav-footer #nav-social-ul li a{ font-size: 10px; padding: 0px; margin: 10px 22px; }
+footer #nav-footer #nav-social-ul li span { float: right; width: 14px; height: 1px; margin: 12px 0px; background: #000000; }
+footer #nav-footer #nav-social-ul img{ float: left; margin: 6px 0px; }
+/*End footer*/

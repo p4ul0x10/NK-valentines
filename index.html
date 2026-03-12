@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Econverse</title>
+	<link rel="stylesheet" type="text/css" href="css/style.css" media="all">
+	<script type="text/javascript" src="js/jquery-3.2.1.min.js"></script>
+
+</head>
+<body>
+	<!-- img first banner -->
+	<img id="box-bg" src="images/banner.png" width="1082" height="634" alt="background new label">
+	<!-- start container -->
+	<section class="container">
+			<!-- start header / menu / busca -->
+			<header>
+				<nav>
+					<ul>
+						<li><a href="#">INSIDE</a></li>
+						<li><a href="#">NEW IN</a></li>
+						<li><a href="#">MADE BY US</a></li>
+						<li><a href="#">SHOP BY</a></li>
+						<li><a href="#">LAST CHANCE</a></li>
+					</ul>
+				</nav>
+				<div id="logo">
+					<img src="images/logo.png" width="107" height="80">
+				</div>
+				<section id="icones">
+					<form>
+						<ul>
+							<a href="#">
+								<img src="images/busca.png" width="14" height="14" alt="busca">
+							</a>
+							<li><a href="#">LOGIN</a></li>
+							<li><a href="#"><b>MY BAG 10</b></a></li>
+						</ul>
+					</form>
+				</section>
+			</header>
+			<!-- end header -->
+			<!-- start main / corpo -->
+			<main>
+				<article id="banner-txt">
+					<p id="titulo">NEW IN FASHION</p>
+					<p id="sub-titulo">NEW REBEL</p>	
+					<p id="txt">
+						Lorem ipsum dolor sit amet, consectetur adipisicing elit,<br>
+						sed do eiusmod tempor incididunt ut labore et dolore magna<br> aliqua. Ut enim ad minim veniam, quis nostrud exercitation<br> ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+					</p><br>
+					<a id="mais" href="#">SAIBA MAIS</a>
+					<span></span>
+				</article>
+				<div id="clear"></div>
+				<section id="banner-txt2">
+					<p id="banner2-titulo">FAVORITE LOOKS</p>
+					<p id="banner2-sub">YOU WILL<br>
+					LOVE IT</p><br>
+					<p id="txt">Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim </p><br><br>
+					<a href="#">VER LOOK COMPLETO </a>
+					<span></span>
+				</section>
+				<img id="banner2" src="images/banner2.png" width="589" height="601" style="margin: 90px 30px;">
+				<section class="carousel1">
+					<div class="img-wrap1">
+						<img src="images/carousel1-img-1.png" width="386" height="485">
+						<img src="images/carousel1-img-2.png" width="386" height="485">
+					</div>
+				</section>
+				<aside id="setas">
+						<ul>
+							<li>
+								<a href="#l" id="l1">
+								     <img src="images/seta-l.png" width="48" height="48" alt="seta l" style="float: left;">
+								</a>
+							</li>
+							<li>
+								<a href="#r" id="r1">
+									<img src="images/seta-r.png" width="48" height="48" alt="seta r" style="float: right;">
+								</a>
+							</li>
+						</ul>
+					</aside>
+				<!-- script carousel 2-->
+				<script type="text/javascript">
+					//$('.img-wrap img:gt(0)').hide();
+					$('#r1').click(function() {
+					    $('.img-wrap1 img:first-child').next().fadeIn().end().appendTo('.img-wrap1');
+					});
+
+					$('#l1').click(function() {
+					    
+					    $('.img-wrap1 img:last-child').prependTo('.img-wrap1'); 
+					});
+				</script>
+				<!-- end carousel 2-->	
+				<section id="banner-side3">
+					<section id="banner3-right">
+						<img id="box-bg-main" src="images/bg-banner3.png" width="853" height="1723" alt="background main offers">
+						<section id="box-txt-1" style="position: relative; margin: 6px 108px;">
+							<p id="banner3-titulo">OUR PIC</p>
+							<p id="banner3-sub">DESIGNERS</p><br>
+							<a href="#" id="banner3-mais">VER TODOS</a>
+							<span></span>
+							<section id="box-img">
+								<section class="img-box">
+									<p>STELLA MACCARTNEY</p>
+									<img src="images/banner3-img-1.png" width="337" height="378" alt="Stella Maccartney" style="float: left;"">
+								</section>
+								<section class="img-box">
+									<p>ZIMMERMANN</p>
+									<img src="images/banner3-img-2.png" width="337" height="378" alt="Zimmermann" style="float: right;">
+								</section>
+							</section>
+						</section>
+					</section>
+					<section id="banner4-right">
+						<section id="box-txt-2">
+							<p id="box-txt">ENJOY OUR SALE</p>
+							<p id="last">LAST CHANCE</p>
+						</section>	
+							<section id="box-img">
+								<section class="img-box">
+									<p id="camisetas">EM CAMISETAS</p>
+									<p class="valor">70</p>
+									<img class="off" src="images/off.png" width="52" height="69"  alt="discont 70% off">
+									<img class="bg" src="images/box-banner4-img-1.png" width="337" height="378" alt="box discont">
+								</section>
+								<section class="img-box">
+									<p id="jaquetas">EM JAQUETAS</p>
+									<p class="valor">80</p>
+									<img class="off" src="images/off.png" width="52" height="69" alt="discont 80% off">
+									<img class="bg" src="images/box-banner4-img-2.png" width="337" height="378" alt="box discont">
+								</section>
+							</section>
+					</section>
+					<section id="banner3-left">
+						<p id="banner3-left-titulo">CHLOÉ</p>
+						<img src="images/banner3.png" width="477" height="538" style="float: left;">
+						<section id="banner3-left-box">
+								<img id="banner4-box" src="images/banner4.png">
+								<img id="box4-txt" src="images/nk-valentines.png" width="241" height="42">
+								<!--<p id="nk-valentines"><b>NK</b> Valentines♥</p>-->
+						</section>
+					</section>
+				</section>
+				<section id="banner4-left">
+					<section id="box-txt-3">
+						<p id="nkstore">NKSTORE</p>
+						<p id="follow">FOLLOW US<br>
+						ON INSTAGRAM</p>
+					</section>	
+						<section id="carousel2">
+						    <div class="img-wrap2">
+								<img id="first" class="carousel2-img" src="images/carousel2-img-1.png" width="280" height="280" alt="nk store 1">
+								<img class="carousel2-img" src="images/carousel2-img-2.png" width="280" height="280" alt="nk store 2">
+							
+								<img class="carousel2-img" src="images/carousel2-img-3.png" width="280" height="280" alt="nk store 3">
+						    </div>   
+							<aside id="setas2">
+								<a href="#ll" class="prev" style="margin: 0px 4px;"><img class="img-seta-l" src="images/seta-l.png" width="48" height="48" align="seta-l"></a>
+								<a href="#rr" class="next" style="margin: 0px 4px;"><img class="img-seta-r" src="images/seta-r.png" width="48" height="48" alt="seta-r"></a>
+							</aside>	
+						</section>
+						<!-- script carousel 2 -->
+						<script type="text/javascript">
+							//$('.img-wrap img:gt(0)').hide();
+							$('.next').click(function() {
+							    $('.img-wrap2 img:first-child').next().fadeIn().end().appendTo('.img-wrap2');
+							});
+
+							$('.prev').click(function() {
+							    
+							    $('.img-wrap2 img:last-child').prependTo('.img-wrap2'); 
+							});
+						</script>
+						<!-- end carousel 2 -->
+				</section>
+				<!-- start footer / rodape -->
+				<footer>
+					<nav id="nav-footer">
+						<ul id="nav-social-ul">
+							<li>
+								<a href="#">FACEBOOK</a>
+								<span></span>
+							</li>
+							<li>
+								<a href="#">INSTAGRAM</a>
+								<span></span>
+							</li>
+							<li><a href="#">TWITTER</a></li>
+							<a href="#"><img src="images/enext.png" width="49" height="16"></a>
+						</ul>
+						<ul id="nav-footer-ul">
+							<li><a href="#">INSTITUCIONAL</a></li>
+							<li><a href="#">ATENDIMENTO</a></li>
+							<li><a href="#">PAGAMENTO</a></li>
+							<li><a href="#">SEGURANÇA</a></li>
+						</ul>
+					</nav>
+				</footer>
+				<!-- end footer / rodape -->
+			</main>
+			<!-- end main / content main / corpo -->
+	</section>
+	<!-- end container -->
+</body>
+</html>
